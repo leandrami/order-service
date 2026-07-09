@@ -6,7 +6,7 @@
   "scripts": {
     "test": "jest",
     "start": "node index.js",
-    "lint": "echo 'Nenhum erro de lint encontrado (pode configurar o ESLint aqui)'",
+    "lint": "echo 'Nenhum erro de lint encontrado (configure o ESLint aqui)'",
     "build": "echo 'Build finalizado com sucesso (sem etapa de compilação necessária)'"
   },
   "keywords": [],
